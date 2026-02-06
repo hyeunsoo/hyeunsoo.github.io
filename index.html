@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>지뢰찾기</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <h1>지뢰찾기</h1>
+    <div id="controls">
+      <div id="difficulty-buttons">
+        <button data-difficulty="beginner" class="active">초급 (9x9)</button>
+        <button data-difficulty="intermediate">중급 (16x16)</button>
+        <button data-difficulty="expert">고급 (30x16)</button>
+      </div>
+      <div id="game-info">
+        <div id="mine-counter">💣 <span id="mines-left">10</span></div>
+        <button id="reset-btn">😀</button>
+        <div id="timer">⏱ <span id="time">000</span></div>
+      </div>
+    </div>
+    <div id="board"></div>
+    <p id="instructions">좌클릭: 칸 열기 | 우클릭: 깃발 꽂기/제거</p>
+  </div>
+  <script src="minesweeper.js"></script>
+</body>
+</html>
